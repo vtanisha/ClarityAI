@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.venv/
+
+# Storage (data files, not code)
+backend/storage/
+backend/.env
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+
+# Miniconda installer
+*.sh
+
+# OS
+.DS_Store
+Thumbs.db
